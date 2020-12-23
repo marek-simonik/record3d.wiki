@@ -1,0 +1,1 @@
+See [this issue](https://github.com/marek-simonik/record3d/issues/7) to learn about the `.depth` files and how to read them (sample Python script included).
